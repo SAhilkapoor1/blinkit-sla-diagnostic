@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blinkit SLA Diagnostic — Capstone Summary</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --border: #334155; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+    main { max-width: 820px; margin: 0 auto; padding: 36px 20px 48px; }
+    h1 { margin: 0 0 6px; font-size: 1.75rem; }
+    .sub { color: var(--muted); margin: 0 0 24px; font-size: 0.95rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 18px 0 26px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+    .label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .value { font-size: 1.35rem; font-weight: 700; margin-top: 4px; color: var(--accent); }
+    h2 { font-size: 1.1rem; margin: 24px 0 10px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    ul { margin: 0; padding-left: 18px; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { background: #0b1220; padding: 2px 6px; border-radius: 5px; font-size: 0.88em; }
+    footer { margin-top: 32px; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Blinkit SLA Diagnostic</h1>
+    <p class="sub">BITSoM Business Analytics with Gen &amp; Agentic AI — Capstone (Parts A–D) · Commit <code>1de46b2</code> on <code>main</code></p>
+
+    <div class="grid">
+      <div class="card"><div class="label">OLS Model R²</div><div class="value">0.6790</div></div>
+      <div class="card"><div class="label">Evening-Peak Rider Corr</div><div class="value">-0.9607</div></div>
+      <div class="card"><div class="label">Top Residual Cluster</div><div class="value">Andheri (0.9345)</div></div>
+      <div class="card"><div class="label">Dataset Size</div><div class="value">9,060 rows</div></div>
+    </div>
+
+    <h2>Key Repository Artifacts</h2>
+    <ul>
+      <li><a href="https://github.com/SAhilkapoor1/blinkit-sla-diagnostic/blob/main/README.md">README.md</a> — Project overview and structure</li>
+      <li><a href="https://github.com/SAhilkapoor1/blinkit-sla-diagnostic/blob/main/docs/executive_memo.md">docs/executive_memo.md</a> — Executive summary and operational fixes</li>
+      <li><a href="https://github.com/SAhilkapoor1/blinkit-sla-diagnostic/blob/main/docs/data_dictionary.md">docs/data_dictionary.md</a> &amp; <a href="https://github.com/SAhilkapoor1/blinkit-sla-diagnostic/blob/main/docs/chart_spec.md">chart_spec.md</a> — Schema and visual specs</li>
+      <li><a href="https://github.com/SAhilkapoor1/blinkit-sla-diagnostic/blob/main/agent/verification_log.md">agent/verification_log.md</a> — Baseline vs. guided run verification</li>
+      <li><a href="https://github.com/SAhilkapoor1/blinkit-sla-diagnostic/tree/main/outputs">outputs/</a> — <code>fingerprint.txt</code>, <code>part_a_results.txt</code>, Part B tables, and Part C regression/residual outputs</li>
+      <li><a href="https://github.com/SAhilkapoor1/blinkit-sla-diagnostic/tree/main/code">code/</a> — <code>part_a.py</code>, <code>part_b.py</code>, <code>part_c.py</code> (with root <code>generate_data.py</code> and <code>helpers.py</code>)</li>
+    </ul>
+
+    <h2>Reproduce Locally</h2>
+    <pre style="background:#0b1220;border:1px solid var(--border);border-radius:8px;padding:12px 14px;overflow-x:auto;font-size:0.88rem;">git clone https://github.com/SAhilkapoor1/blinkit-sla-diagnostic.git
+cd blinkit-sla-diagnostic
+python generate_data.py
+python code/part_a.py
+python code/part_b.py
+python code/part_c.py</pre>
+
+    <footer>
+      Repository: <a href="https://github.com/SAhilkapoor1/blinkit-sla-diagnostic">github.com/SAhilkapoor1/blinkit-sla-diagnostic</a>
+    </footer>
+  </main>
+</body>
+</html>
